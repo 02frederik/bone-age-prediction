@@ -94,4 +94,5 @@ https://doi.org/10.1148/radiol.2018180736
 
 This project is developed for educational and portfolio
 purposes. The model has not been clinically validated
-and is not intended for medical diagnosis.
+and is not intended for medical diagnosis. Dataset from Kaggle: 
+https://www.kaggle.com/datasets/kmader/rsna-bone-age/
