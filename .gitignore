@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# RSNA datasets
+data/
+bone_age/
+BoneAge/
+boneage-*-dataset/
+boneage-*-dataset.csv
+*.zip
+
+# Model weights and checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Experiment outputs and predictions
+runs/
+*_results.csv
+*_predictions.csv
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# macOS
+.DS_Store
