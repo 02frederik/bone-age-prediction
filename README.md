@@ -16,7 +16,7 @@ I created my own random 80/10/10 split using a fixed seed of 42:
 | Validation | 1,261 | Model selection and error analysis |
 | Internal test | 1,262 | Final evaluation |
 
-Bone age refers to the reference skeletal age in the dataset, not necessarily the child's chronological age. The test set in this project is an internal split, not the official RSNA challenge test set.
+Bone age refers to the reference skeletal age in the dataset, not necessarily the child's chronological age. The test set in this project is an internal split, which doesn't replicate the official RSNA challenge test set.
 
 ## Methodology
 
@@ -24,7 +24,7 @@ Bone age refers to the reference skeletal age in the dataset, not necessarily th
 
 I padded the images to a square before resizing them to 224 × 224 pixels to preserve the original aspect ratio of the hand. Resizing directly to a square could distort the shape and proportions of the bones, which may contain useful information for bone age prediction.
 
-Pixel intensities were scaled to [0, 1], the grayscale channel was repeated three times, and ImageNet normalization was applied to match the pretrained model's input format. Bone age was also standardized using only the training-set mean and standard deviation.
+Pixel intensities were scaled to [0, 1], the grayscale channel was repeated three times, and ImageNet normalisation was applied to match the pretrained model's input format. Bone age was also standardised using only the training-set mean and standard deviation.
 
 ### 2. Baseline and transfer learning
 
@@ -69,7 +69,7 @@ I wanted to understand where the model struggled rather than evaluate it solely 
 
 - Errors were generally higher for the youngest and oldest bone age groups. The model tended to overestimate lower bone ages and underestimate higher bone ages.
 - Including the recorded sex improved overall validation MAE, but not every age/sex subgroup benefited.
-- Visual inspection of low- and high-error validation examples suggested that brightness, orientation and framing might affect predictions. One high-error image appeared visually unremarkable, so image appearance alone could not explain every error.
+- Visual inspection of low- and high-error validation examples suggested that brightness, orientation and framing could affect predictions. One high-error image appeared visually unremarkable, so image appearance alone could not explain every error.
 
 To investigate brightness and contrast more systematically, I analyzed 254 validation images of female subjects with bone ages in the 5–10-year group. The highest brightness quartile had an MAE of 17.01 months, compared with 11.85 months in the medium-low quartile. The relationship between global contrast and error was less consistent.
 
@@ -81,7 +81,7 @@ The model was evaluated on one internal split and has not been externally or cli
 
 Potential extensions include targeted image augmentation, contrast enhancement, hand segmentation, image alignment, alternative architectures and more complex multimodal fusion. Repeated experiments and external evaluation would be necessary to investigate whether these changes improve generalization.
 
-This is an educational portfolio project, not a medical diagnostic tool.
+This is solely an educational portfolio project.
 
 ## How to run
 
